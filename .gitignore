@@ -1,3 +1,7 @@
 .DS_Store
 *.log
 .claude/settings.local.json
+
+# Local safety net for the six never-touch files (see .protected-backup/MANIFEST.txt).
+# Deliberately untracked: it must survive a bad checkout, not travel with the repo.
+.protected-backup/
