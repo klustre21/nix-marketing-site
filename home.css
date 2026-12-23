@@ -131,6 +131,7 @@ h3{font-weight:600;font-size:1.5rem;letter-spacing:-.02em;line-height:1.2}
 .risk p{margin-top:16px;font-size:1.0625rem}
 
 .long{display:grid;gap:44px clamp(28px,4vw,56px)}
+.long .phone{align-self:start}
 .long-list{display:grid;gap:26px}
 dt{font-weight:600;font-size:1.25rem;letter-spacing:-.015em}
 dd{margin:6px 0 0;color:var(--soft)}
