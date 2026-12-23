@@ -95,6 +95,8 @@ h3{font-weight:600;font-size:1.5rem;letter-spacing:-.02em;line-height:1.2}
 .sos-phone{container-type:inline-size}
 .ring{position:absolute;inset:9px;visibility:hidden;border-radius:38px;overflow:hidden;--u:calc((100cqw - 0px)/430)}
 .go .ring{visibility:visible}
+/* the close button drawn on the screen, made real */
+.x{position:absolute;z-index:2;right:calc(9px + 2.2%);top:calc(9px + 5.4%);width:48px;height:48px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer}
 .ring::before{content:"";position:absolute;left:12%;right:12%;top:27%;height:35%;background:var(--bg)}
 .ring::after{content:"";position:absolute;left:25%;right:25%;top:11.2%;height:2.4%;background:var(--bg)}
 .cyc{position:absolute;z-index:1;left:0;right:0;top:11.35%;text-align:center;font-size:calc(14*var(--u));line-height:1.45;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8B96A0;font-variant-numeric:tabular-nums}
@@ -124,7 +126,7 @@ h3{font-weight:600;font-size:1.5rem;letter-spacing:-.02em;line-height:1.2}
 .ticksx{position:relative;height:30px;font-size:.875rem;color:var(--soft)}
 .ticksx span{position:absolute;top:8px;left:calc((var(--t) - 7)/14*100%);transform:translateX(-50%);white-space:nowrap}
 .ticksx span:first-child{transform:none}.ticksx span:last-child{transform:translateX(-100%)}
-.hours figcaption{margin-top:14px;color:var(--soft)}
+.hours figcaption,.shot figcaption{margin-top:14px;color:var(--soft)}
 .risk{margin-top:clamp(56px,7vw,96px)}
 .risk p{margin-top:16px;font-size:1.0625rem}
 

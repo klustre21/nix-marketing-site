@@ -29,7 +29,7 @@
     t.forEach(function (v, i) {
       var li = cols.children[i]; li.style.setProperty("--n", v);
       li.children[1].textContent = v;
-      li.children[2].textContent = (t.length > 9 && window.innerWidth < 820 ? "" : "Day ") + (i * STEP + 1);
+      li.children[2].textContent = !v ? (t.length > 9 && window.innerWidth < 820 ? "Quit" : "Quit day") : (t.length > 9 && window.innerWidth < 820 ? "" : "Day ") + (i * STEP + 1);
     });
     $("#p-n").textContent = n;
     $("#p-d").textContent = (t.length - 1) * STEP;
@@ -44,11 +44,11 @@
   window.addEventListener("resize", draw);
 
   /* The app's breathing timing: 4 in, 4 hold, 6 out, six cycles. */
-  var go = $("#breathe"), phone = $("#sosp"), ball = $(".ball"), arc = $(".arc"), say2 = $(".say"), word = $(".say b"), num = $(".say span"), cyc = $(".cyc"), say = $("#say");
+  var go = $("#breathe"), phone = $("#sosp"), ball = $(".ball"), arc = $(".arc"), say2 = $(".say"), word = $(".say b"), num = $(".say span"), cyc = $(".cyc"), say = $("#say"), x = $("#sosx");
   var t0 = 0, raf = 0, last = "";
   function ease(x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
   function stop(done) {
-    cancelAnimationFrame(raf); raf = 0; last = ""; phone.classList.remove("go");
+    cancelAnimationFrame(raf); raf = 0; last = ""; phone.classList.remove("go"); x.hidden = true;
     go.textContent = done ? "Go again" : "Breathe with it"; say.textContent = done ? "Done. Six cycles." : "";
   }
   function tick(now) {
@@ -65,8 +65,10 @@
   go.hidden = false;
   go.addEventListener("click", function () {
     if (raf) return stop(false);
-    phone.classList.add("go"); go.textContent = "Stop"; t0 = performance.now(); raf = requestAnimationFrame(tick);
+    phone.classList.add("go"); x.hidden = false; go.textContent = "Stop"; t0 = performance.now(); raf = requestAnimationFrame(tick);
+    /* On phones the screen sits below the button: bring it up with its own close button in view. */
     var r = phone.getBoundingClientRect();
-    if (r.top > window.innerHeight * 0.55 || r.bottom < 200) phone.scrollIntoView({ block: "center", behavior: calm.matches ? "auto" : "smooth" });
+    if (r.top > window.innerHeight * 0.55 || r.bottom < 200) phone.scrollIntoView({ block: "start", behavior: calm.matches ? "auto" : "smooth" });
   });
+  x.addEventListener("click", function () { stop(false); go.focus({ preventScroll: true }); });
 })();
