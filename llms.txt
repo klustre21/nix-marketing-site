@@ -12,7 +12,7 @@ from smoking research transfer badly.
 
 - **Personalized taper** — a reduction schedule built from the user's own logged habit,
   rather than a fixed pamphlet plan.
-- **Craving SOS** — a guided protocol for the acute craving window, roughly five minutes.
+- **Craving SOS** — guided breathing and urge-surfing for the moment a craving hits.
 - **Performance Mode** — front-loads remaining allowance around protected work hours, so
   withdrawal fog lands in the hours that matter least.
 - **Recovery Score** — a four-factor measure that dips on a slip and recovers, without
