@@ -136,3 +136,32 @@
   .post-item h2 { font-size: 1.18rem; }
   .post-cta { padding: 22px; }
 }
+
+/* Schedule tables inside a post. Wrapped so a wide table scrolls on a phone rather than
+   widening the page. */
+.post-table-wrap { overflow-x: auto; margin: 24px 0; }
+
+.post-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.post-table caption {
+  text-align: left;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding-bottom: 10px;
+}
+
+.post-table th,
+.post-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 11px 14px 11px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.post-table th { color: var(--text); font-weight: 600; }
