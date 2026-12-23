@@ -7,26 +7,23 @@
   <title>NIX — Quit Zyn. Keep your edge.</title>
   <meta name="description" content="NIX is a precision quit app for nicotine pouches. A personalized taper plan, an hour-by-hour roadmap through withdrawal, and real-time craving support — so you can quit Zyn without losing your work performance." />
   <meta property="og:title" content="NIX — Quit Zyn. Keep your edge." />
-  <meta property="og:description" content="A precision quit app for nicotine pouches. No lectures. No shame. Just a protocol that works." />
+  <meta property="og:description" content="A precision quit app for nicotine pouches. No lectures. No shame. Just a protocol." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png" />
   <link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
-  <link rel="preload" as="image" href="assets/today-screen.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preload" href="assets/fonts/instrument-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="home.css?v=1" />
+  <meta name="theme-color" content="#0A0C0F" />
   <link rel="canonical" href="https://nixthepouch.com/" />
   <meta property="og:url" content="https://nixthepouch.com/" />
-  <!-- PNG, not WebP: some link scrapers won't render WebP cards. Regenerate with
-       python3 ~/seo-engine/tools/build_og_image.py brand-card assets/og-home.png -->
-  <meta property="og:image" content="https://nixthepouch.com/assets/og-home.png" />
+  <!-- PNG, not WebP: some link scrapers won't render WebP cards. -->
+  <meta property="og:image" content="https://nixthepouch.com/assets/og-home-2.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="NIX — Quit Zyn. Keep your edge. A precision quit app for nicotine pouches." />
+  <meta property="og:image:alt" content="NIX — Quit Zyn. Keep your edge. A staircase of pouches from 8 a day down to 0, beside the NIX plan screen." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://nixthepouch.com/assets/og-home.png" />
+  <meta name="twitter:image" content="https://nixthepouch.com/assets/og-home-2.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -131,391 +128,172 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ======================= NAV ======================= -->
-  <header class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#top" class="wordmark" aria-label="NIX home">
-        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
-          <rect width="32" height="32" rx="8" fill="var(--surface)"/>
-          <circle cx="16" cy="16" r="10.5" fill="none" stroke="#242a32" stroke-width="3.4"/>
-          <path d="M5.5 16a10.5 10.5 0 0 1 21 0" fill="none" stroke="var(--mint)"
-                stroke-width="3.4" stroke-linecap="round"/>
-          <circle cx="16" cy="16" r="6.4" fill="#12161b" stroke="#2b323a" stroke-width="1"/>
-        </svg>
-        <span>NIX</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
+  <header class="nav on" id="nav">
+    <div class="wrap nav-in">
+      <a href="#top" class="brand" aria-label="NIX home"><img src="assets/home/icon.webp" width="36" height="36" alt="" /><span>NIX</span></a>
+      <nav class="nav-links" id="menu" aria-label="Primary">
         <a href="#protocol">The Protocol</a>
         <a href="#sos">Craving SOS</a>
         <a href="#performance">Performance Mode</a>
         <a href="#faq">FAQ</a>
         <a href="blog/">Blog</a>
       </nav>
-      <a href="https://apps.apple.com/app/apple-store/id6798907308?pt=129234132&amp;ct=site-nav&amp;mt=8" class="btn btn-primary btn-sm">Download on iOS</a>
+      <a class="btn btn-s" href="https://apps.apple.com/app/apple-store/id6798907308?pt=129234132&amp;ct=site-nav&amp;mt=8">Download on iOS</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
     </div>
   </header>
 
-  <main id="top">
-
-    <!-- ======================= HERO ======================= -->
-    <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-grid">
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-in">
         <div class="hero-copy">
-          <p class="eyebrow reveal">For Zyn · Velo · On! · Rogue</p>
-          <h1 class="reveal d1">Quit Zyn without <em>losing your edge.</em></h1>
-          <p class="lede reveal d2">NIX replaces willpower and shame with a personalized taper plan, an hour-by-hour roadmap through withdrawal, and real-time craving support — built for people who can't afford to slow down.</p>
-          <div class="hero-actions reveal d3">
-            <a href="https://apps.apple.com/app/apple-store/id6798907308?pt=129234132&amp;ct=site-hero&amp;mt=8" class="btn btn-primary">Download on iOS</a>
-            <a href="#protocol" class="btn btn-ghost">See the protocol</a>
+          <p class="for">For Zyn · Velo · On! · Rogue</p>
+          <h1>Quit Zyn without <em>losing your edge.</em></h1>
+          <p class="lede">NIX replaces willpower and shame with a personalized taper plan, an <span class="nb">hour-by-hour</span> roadmap through withdrawal, and real-time craving support — built for people who can't afford to slow down.</p>
+          <div class="acts">
+            <a class="btn" href="https://apps.apple.com/app/apple-store/id6798907308?pt=129234132&amp;ct=site-hero&amp;mt=8">Download on iOS</a>
+            <a class="more" href="#protocol">See the protocol</a>
           </div>
-          <p class="hero-note reveal d4">No lectures. No shame. Just a protocol that works.</p>
         </div>
 
-        <!-- Phone mockup: SOS breathing screen -->
-        <div class="hero-visual reveal d2">
-          <div class="phone" aria-label="NIX app — Craving SOS breathing screen">
-            <div class="phone-screen sos-screen">
-              <div class="phone-status"><span>19:42</span><span class="status-dots">●●●</span></div>
-              <div class="sos-topbar">
-                <span class="sos-cycle" id="breath-cycle">CYCLE 1 OF 6</span>
-                <span class="sos-close" aria-hidden="true">&times;</span>
-              </div>
-              <div class="breath-wrap">
-                <svg class="breath-track" viewBox="0 0 210 210" aria-hidden="true">
-                  <circle cx="105" cy="105" r="98" fill="none" stroke="#1E242B" stroke-width="6"/>
-                  <circle id="breath-arc" cx="105" cy="105" r="98" fill="none" stroke="#2DD4BF" stroke-width="8"
-                          stroke-linecap="round" stroke-dasharray="615.75" stroke-dashoffset="580"
-                          transform="rotate(-90 105 105)"/>
-                </svg>
-                <div class="breath-core" id="breath-core">
-                  <span class="breath-word" id="breath-word">Breathe in</span>
-                  <span class="breath-count" id="breath-count">4</span>
-                </div>
-              </div>
-              <p class="sos-caption" id="breath-caption">The urge peaks at 90 seconds, then it falls.</p>
-              <span class="sos-coach">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.6 0-3-.4-4.3-1.1L3 20l1.1-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
-                Talk to coach
-              </span>
-              <div class="sos-btns">
-                <span class="sos-btn sos-btn-amber">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h9a3 3 0 1 0-3-3M3 12h13a3 3 0 1 1-3 3M3 16h7"/></svg>
-                  I'm struggling
-                </span>
-                <span class="sos-btn sos-btn-dark">I'm through it &rarr;</span>
+        <figure class="phone hero-phone"><img src="assets/home/plan.webp" width="720" height="1561" fetchpriority="high" alt="The NIX plan screen: 8 a day to 0 in 21 days, with a quit date, the taper steps 8, 6, 5, 4, 3, 2, 1, 0 and a taper curve." /></figure>
+
+        <div class="stairs" id="stairs" style="--h:19px">
+          <div class="stairs-top">
+            <div class="ask">
+              <label for="day">Pouches a day</label>
+              <div class="step">
+                <button type="button" data-step="-1" aria-label="One fewer a day">−</button>
+                <input id="day" type="range" min="2" max="20" value="8" aria-describedby="plan-line" />
+                <button type="button" data-step="1" aria-label="One more a day">+</button>
               </div>
             </div>
+            <p class="plan-line" id="plan-line"><b><span id="p-n">8</span> a day to 0 in <span id="p-d">21</span> days.</b> <span class="cost">Keep going instead and it's about <span id="p-c">$1,140</span> a year.</span></p>
           </div>
+          <ol class="cols" id="cols">
+            <li style="--n:8"><i></i><b>8</b><span>Day 1</span></li>
+            <li style="--n:6"><i></i><b>6</b><span>Day 4</span></li>
+            <li style="--n:5"><i></i><b>5</b><span>Day 7</span></li>
+            <li style="--n:4"><i></i><b>4</b><span>Day 10</span></li>
+            <li style="--n:3"><i></i><b>3</b><span>Day 13</span></li>
+            <li style="--n:2"><i></i><b>2</b><span>Day 16</span></li>
+            <li style="--n:1"><i></i><b>1</b><span>Day 19</span></li>
+            <li class="zero" style="--n:0"><i></i><b>0</b><span>Day 22</span></li>
+          </ol>
+          <p class="fine">Same steps the app uses for its taper plan: about a quarter fewer every three days. Cost uses 40¢ a pouch, the app's starting estimate. You set your own numbers in NIX.</p>
         </div>
       </div>
     </section>
 
-    <!-- ======================= TRUST STRIP ======================= -->
-    <section class="strip">
-      <div class="container strip-inner">
-        <div class="strip-item"><strong>5 min</strong><span>most cravings break inside it — NIX gets you through</span></div>
-        <div class="strip-divider" aria-hidden="true"></div>
-        <div class="strip-item"><strong>72 hrs</strong><span>mapped hour-by-hour, so nothing surprises you</span></div>
-        <div class="strip-divider" aria-hidden="true"></div>
-        <div class="strip-item"><strong>0 accounts</strong><span>your quit history is encrypted on your device</span></div>
+    <section class="sec" id="protocol">
+      <div class="wrap">
+        <div class="head">
+          <h2>A plan built from your habit, not a pamphlet.</h2>
+          <p>Eight quick questions become a day-by-day taper schedule and an hour-by-hour map of your first 72 hours. You always know your next move.</p>
+        </div>
+        <h3 class="road-h">The first 72 hours, as the app maps them</h3>
+        <ol class="road">
+          <li style="--w:12"><span class="hr">0–12h</span><h4>The countdown starts</h4><p class="feel">Restlessness. Reaching for a tin that isn't there.</p><p class="do">Drink a glass of water each time you'd normally reach for a pouch.</p></li>
+          <li style="--w:12"><span class="hr">12–24h</span><h4>Nicotine mostly cleared</h4><p class="feel">Brain fog. Trouble sitting still.</p><p class="do">Eat proper meals. Keep decisions small today.</p></li>
+          <li style="--w:24"><span class="hr">24–48h</span><h4>The loud middle</h4><p class="feel">Short fuse. Cravings that come in waves.</p><p class="do">Every craving: open SOS, breathe through one wave. Get outside once.</p></li>
+          <li class="peak" style="--w:24"><span class="hr">48–72h</span><h4>The peak, then it drops</h4><p class="feel">Peak restlessness and fog. Sleep may be rough.</p><p class="do">Front-load hard work in the morning; keep the afternoon light. If you slip, log it and keep going.</p></li>
+        </ol>
       </div>
     </section>
 
-    <!-- ======================= THE PROTOCOL ======================= -->
-    <section class="section" id="protocol">
-      <div class="container">
-        <p class="eyebrow reveal">The Protocol</p>
-        <h2 class="reveal d1">A plan built from your habit,<br/>not a pamphlet.</h2>
-        <p class="section-lede reveal d2">Eight quick questions become a day-by-day taper schedule and an hour-by-hour map of your first 72 hours. You always know your next move.</p>
-
-        <div class="protocol-grid">
-          <!-- Taper chart card -->
-          <div class="card card-wide reveal">
-            <div class="card-head">
-              <h3>Your taper, charted</h3>
-              <p>Cold turkey is a cliff. NIX is a controlled descent — your daily pouch allowance steps down on a schedule your brain can actually keep up with.</p>
-            </div>
-            <div class="taper-chart">
-              <svg viewBox="0 0 560 240" role="img" aria-label="Chart comparing quitting without a plan — a flat line — against the NIX taper curve stepping down to zero">
-                <defs>
-                  <linearGradient id="mintFill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.25"/>
-                    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
-                  </linearGradient>
-                </defs>
-                <g class="grid-lines" stroke="#1E242B" stroke-width="1">
-                  <line x1="40" y1="40" x2="540" y2="40"/>
-                  <line x1="40" y1="90" x2="540" y2="90"/>
-                  <line x1="40" y1="140" x2="540" y2="140"/>
-                  <line x1="40" y1="190" x2="540" y2="190"/>
-                </g>
-                <text x="40" y="228" class="axis-label">Day 1</text>
-                <text x="480" y="228" class="axis-label">Day 21</text>
-                <!-- flat "no plan" line -->
-                <path class="line-flat" d="M40 52 C 180 50, 380 56, 540 50" fill="none" stroke="#59646F" stroke-width="2.5" stroke-dasharray="6 7"/>
-                <text x="410" y="38" class="chart-label muted-label">Without a plan</text>
-                <!-- NIX taper curve -->
-                <path class="area-mint" d="M40 60 L120 60 L120 88 L200 88 L200 114 L280 114 L280 140 L360 140 L360 164 L440 164 L440 190 L540 190 L540 190 L540 240 L40 240 Z" fill="url(#mintFill)" stroke="none"/>
-                <path class="line-mint" d="M40 60 L120 60 L120 88 L200 88 L200 114 L280 114 L280 140 L360 140 L360 164 L440 164 L440 190 L540 190" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linejoin="round"/>
-                <circle class="taper-dot" cx="540" cy="190" r="5" fill="#2DD4BF"/>
-                <text x="330" y="105" class="chart-label mint-label">With NIX</text>
-              </svg>
-              <div class="chart-key">
-                <span><i class="key-dot key-mint"></i>Your NIX taper</span>
-                <span><i class="key-dot key-flat"></i>White-knuckling it</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- 72-hour roadmap card -->
-          <div class="card reveal d1">
-            <div class="card-head">
-              <h3>The 72-hour roadmap</h3>
-              <p>Withdrawal isn't a mystery — it's a schedule. NIX tells you what each stretch will feel like and exactly what to do in it.</p>
-            </div>
-            <ol class="roadmap">
-              <li>
-                <span class="rm-hour">Hr 0–6</span>
-                <div><strong>The itch</strong><p>Mild pull. Log it, don't fight it — your allowance still covers you.</p></div>
-              </li>
-              <li>
-                <span class="rm-hour">Hr 6–24</span>
-                <div><strong>The fog</strong><p>Focus dips. Performance Mode front-loads your remaining pouches around deep work.</p></div>
-              </li>
-              <li class="rm-peak">
-                <span class="rm-hour">Hr 24–48</span>
-                <div><strong>The peak</strong><p>Cravings crest here. SOS is one tap away — most waves break within a few minutes.</p></div>
-              </li>
-              <li>
-                <span class="rm-hour">Hr 48–72</span>
-                <div><strong>The turn</strong><p>Cravings thin out. NIX shifts from crisis support to protecting the streak you just built.</p></div>
-              </li>
-            </ol>
+    <section class="sec sos" id="sos">
+      <div class="wrap sos-in">
+        <div class="sos-copy">
+          <h2>The worst five minutes, never faced alone.</h2>
+          <p>One tap opens a guided breathing ring or an "urge surf" exercise that rides the craving until it breaks. Need words instead? Chat live with an AI coach that already knows your triggers, your taper, and your history.</p>
+          <div class="try">
+            <button class="btn btn-line" type="button" id="breathe" hidden>Breathe with it</button>
+            <p>4 seconds in, 4 held, 6 out, six times. The app adds a tap you can feel at each change.</p>
           </div>
         </div>
+        <figure class="phone sos-phone" id="sosp">
+          <img src="assets/home/sos.webp" width="720" height="1561" loading="lazy" alt="The Craving SOS screen: a breathing ring that says Breathe out, 6, on cycle 4 of 6, with buttons for I'm struggling, I'm through it, and Talk to coach." />
+          <div class="ring" aria-hidden="true">
+            <span class="cyc">Cycle 1 of 6</span>
+            <svg viewBox="0 0 280 280"><circle cx="140" cy="140" r="137.5"/><circle class="arc" cx="140" cy="140" r="137.5" pathLength="100"/></svg>
+            <div class="ball"></div>
+            <div class="say"><b>Breathe in</b><span>4</span></div>
+          </div>
+        </figure>
+        <figure class="phone coach-phone"><img src="assets/home/coach.webp" width="760" height="1514" loading="lazy" alt="A chat with the NIX Coach. Asked why do I feel like this, it explains that work stress is pressing the same button; asked for a distraction, it suggests standing up and doing 10 pushups." /></figure>
+        <p class="sr" id="say" aria-live="assertive"></p>
       </div>
     </section>
 
-    <!-- ======================= CRAVING SOS ======================= -->
-    <section class="section section-alt" id="sos">
-      <div class="container split">
-        <div class="split-copy">
-          <p class="eyebrow ember reveal">Craving SOS</p>
-          <h2 class="reveal d1">The worst five minutes,<br/>never faced alone.</h2>
-          <p class="section-lede reveal d2">One tap opens a guided breathing ring or an "urge surf" exercise that rides the craving until it breaks. Need words instead? Chat live with an AI coach that already knows your triggers, your taper, and your history.</p>
-          <ul class="check-list reveal d3">
-            <li>Haptic-synced breathing ring for acute cravings</li>
-            <li>Urge-surfing visual — watch the wave crest and break</li>
-            <li>AI coach with full context: your triggers, risk hours, and plan</li>
-          </ul>
-        </div>
-        <div class="split-visual reveal d2">
-          <!-- Coach chat mockup -->
-          <div class="chat-card" aria-label="NIX AI coach chat example">
-            <div class="chat-head">
-              <span class="coach-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4c.7 4.4 2.3 6 6.5 6.7-4.2.7-5.8 2.3-6.5 6.7-.7-4.4-2.3-6-6.5-6.7C8.7 10 10.3 8.4 11 4z"/><path d="M18.5 3v4M16.5 5h4"/></svg>
-              </span>
-              <strong>NIX Coach</strong>
-              <span class="chat-end">&times; End session</span>
-            </div>
-            <div class="chat-body">
-              <div class="msg user">Craving hard. Just got out of a brutal meeting.</div>
-              <div class="msg coach">That tracks — post-meeting stress is your #1 trigger, usually around this hour. This wave will peak in about 90 seconds and then fall. Want the ring, or want to talk through it?</div>
-              <div class="msg user">Talk. I'm at my desk.</div>
-              <div class="msg coach">Good. You're 41 hours in — the peak window. Every craving you outlast right now is the steepest part of the curve. Sip water, feet flat on the floor. I'll check back in two minutes.</div>
-              <div class="msg coach typing"><span></span><span></span><span></span></div>
-            </div>
-            <div class="chat-chips">
-              <span class="chip">It's getting worse</span>
-              <span class="chip">Why do I feel like this?</span>
-              <span class="chip">Give me a distraction</span>
-            </div>
-            <div class="chat-input">
-              <span class="chat-field">Tell the coach what's happening…</span>
-              <span class="chat-send" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================= RECOVERY SCORE ======================= -->
-    <section class="section" id="score">
-      <div class="container split split-flip">
-        <div class="split-visual reveal d2">
-          <div class="score-card" aria-label="Recovery Score example: 84 points across four factors">
-            <div class="score-ring-wrap">
-              <svg class="score-ring" viewBox="0 0 200 200">
-                <circle cx="100" cy="100" r="86" fill="none" stroke="#1E242B" stroke-width="12"/>
-                <circle class="score-arc" cx="100" cy="100" r="86" fill="none" stroke="#2DD4BF" stroke-width="12"
-                        stroke-linecap="round" stroke-dasharray="540.4" stroke-dashoffset="540.4"
-                        transform="rotate(-90 100 100)"/>
-              </svg>
-              <div class="score-center">
-                <span class="score-num" data-count="84" data-duration="1400">0</span>
-                <span class="score-cap">Recovery Score</span>
-              </div>
-            </div>
-            <ul class="score-factors">
-              <li><span>Streak momentum</span><i class="bar"><b style="--w:92%"></b></i></li>
-              <li><span>Taper adherence</span><i class="bar"><b style="--w:88%"></b></i></li>
-              <li><span>Craving response</span><i class="bar"><b style="--w:79%"></b></i></li>
-              <li><span>Slip recovery</span><i class="bar bar-amber"><b style="--w:71%"></b></i></li>
-            </ul>
-            <p class="score-note">Yesterday's slip: <strong>−4 points</strong>, not a reset.</p>
-          </div>
-        </div>
-        <div class="split-copy">
-          <p class="eyebrow reveal">Recovery Score</p>
-          <h2 class="reveal d1">A slip is data.<br/>Not a verdict.</h2>
-          <p class="section-lede reveal d2">Most quit apps give you one number, and a slip sends it to zero. That's exactly when people give up. NIX also scores your progress across four factors, so a bad hour dents your score instead of erasing it.</p>
-          <ul class="check-list reveal d3">
-            <li>A four-factor score, not just a streak counter</li>
+    <section class="sec" id="score">
+      <div class="wrap two">
+        <div>
+          <h2>A slip is data. Not&nbsp;a&nbsp;verdict.</h2>
+          <p>On a bare streak counter, one slip sends the number to zero. NIX also scores your progress across four factors, so a bad hour dents your score instead of erasing it.</p>
+          <ul class="ticks">
+            <li>Streak momentum, taper adherence, craving response and slip recovery</li>
             <li>A slip costs points. The score never resets to zero.</li>
             <li>The taper plan adapts to a bad week instead of forcing a restart</li>
           </ul>
         </div>
+        <figure class="shot"><img src="assets/home/today-card.webp" width="900" height="425" loading="lazy" alt="Today's pouches in the app: 0 of 8 used, a recovery score of 54, and the first pouch slot at 8:00 AM." /></figure>
       </div>
     </section>
 
-    <!-- ======================= PERFORMANCE MODE ======================= -->
-    <section class="section section-alt" id="performance">
-      <div class="container">
-        <p class="eyebrow reveal">Performance Mode</p>
-        <h2 class="reveal d1">Your output is protected.</h2>
-        <p class="section-lede reveal d2">The real fear isn't the craving — it's shipping worse work while you quit. Performance Mode front-loads your remaining daily allowance around your protected work hours, so your edge stays intact when it matters most.</p>
-
-        <div class="split perf-split">
-          <div class="split-copy">
-            <ul class="check-list reveal d2">
-              <li>Front-loads your daily allowance around protected work hours</li>
-              <li>Pouches are earned unlocks on a schedule — "next pouch at 8:00 AM," not a guilt trip</li>
-              <li>Risk windows forecast from your own log and flagged before they hit</li>
-            </ul>
-            <div class="card perf-mini reveal d3">
-              <div class="perf-track" role="img" aria-label="A workday timeline showing pouch allowance concentrated around protected deep-work hours from 9am to 1pm">
-                <div class="perf-block perf-low"><span>7 AM</span></div>
-                <div class="perf-block perf-protected">
-                  <span class="perf-tag">Protected</span>
-                  <span>9 AM – 1 PM</span>
-                </div>
-                <div class="perf-block perf-mid"><span>2 PM</span></div>
-                <div class="perf-block perf-low"><span>6 PM</span></div>
-                <div class="perf-block perf-off"><span>10 PM</span></div>
-              </div>
-              <div class="perf-legend">
-                <span><i class="key-dot key-mint"></i>Protected hours</span>
-                <span><i class="key-dot key-amber"></i>Allowance</span>
-                <span><i class="key-dot key-flat"></i>Off hours</span>
-              </div>
-              <p class="perf-caption">NIX schedules your taper around your calendar — not the other way around.</p>
-            </div>
-          </div>
-
-          <!-- Phone mockup: Today tab (real app screenshot) -->
-          <div class="split-visual reveal d3">
-            <div class="phone phone-today">
-              <picture>
-                <source srcset="assets/today-screen.webp" type="image/webp" />
-                <img class="phone-shot" src="assets/today-screen.png" fetchpriority="high" decoding="async" alt="NIX app — Today screen showing daily pouch allowance, recovery score, and a predicted risk window" />
-              </picture>
-            </div>
+    <section class="sec day" id="performance">
+      <div class="wrap">
+        <div class="head">
+          <h2>Your output is protected.</h2>
+          <p>The real fear isn't the craving — it's shipping worse work while you quit. Performance Mode front-loads your remaining daily allowance around your protected work hours, so your edge stays intact when it matters most.</p>
+        </div>
+        <figure class="hours" role="img" aria-label="Example day on 8 pouches with work hours protected from 9 AM to 5 PM: 6 pouches fall inside those hours and 2 fall outside.">
+          <div class="bar"><div class="guard"><span>Protected 9 AM – 5 PM</span></div>
+            <i style="--t:8"></i><i style="--t:9.75"></i><i style="--t:11"></i><i style="--t:12.25"></i><i style="--t:13.5"></i><i style="--t:14.75"></i><i style="--t:16.25"></i><i style="--t:19.5"></i></div>
+          <div class="ticksx"><span style="--t:7">7 AM</span><span style="--t:9">9</span><span style="--t:12">Noon</span><span style="--t:17">5 PM</span><span style="--t:21">9 PM</span></div>
+          <figcaption>An 8-a-day example: 6 pouches inside protected hours, 2 outside. Same daily total.</figcaption>
+        </figure>
+        <div class="two risk">
+          <figure class="shot"><img src="assets/home/risk.webp" width="900" height="880" loading="lazy" alt="The app's risk card: moderate risk right now, next window driving from 7 to 9 AM, and a bar chart of the next 24 hours." /></figure>
+          <div>
+            <h3>See the hard hours coming.</h3>
+            <p>Risk windows are forecast from your own log and flagged before they hit. The commute, the 3 PM slump, whatever yours turn out to be.</p>
+            <p>Pouches run on a schedule too: "next pouch at 8:00 AM," not a guilt trip.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================= SUPPORTING FEATURES ======================= -->
-    <section class="section" id="more">
-      <div class="container">
-        <p class="eyebrow reveal">And the long game</p>
-        <h2 class="reveal d1">Precision from minute 20<br/>to month 12.</h2>
-
-        <div class="feature-grid">
-          <div class="card reveal">
-            <h3>Recovery &amp; Health Timeline</h3>
-            <p>No vague "it gets better." A concrete milestone map — 20 markers from your first hour through month 12 — with a "you are here" marker the whole way.</p>
-            <ul class="timeline-mini">
-              <li class="done"><span>20 min</span>Your first milestone</li>
-              <li class="done"><span>24 hrs</span>One full day, logged</li>
-              <li class="here"><span>48 hrs</span>You are here</li>
-              <li><span>2&ndash;3 mo</span>The PAWS window most apps skip</li>
-              <li><span>12 mo</span>20 milestones, mapped end to end</li>
-            </ul>
-          </div>
-
-          <div class="card reveal d1">
-            <h3>Weekly AI Pattern Insights</h3>
-            <p>NIX reads your own logs — sleep, triggers, risk hours — and writes you a plain-English weekly report with one concrete thing to try next.</p>
-            <div class="insight-quote">
-              <p>"Your slips cluster between 3–5 PM after short sleep. This week: move your afternoon allowance 30 minutes earlier and take the 3 PM walk we tested."</p>
-              <span>— Your Week 2 report</span>
-            </div>
-          </div>
-
-          <div class="card reveal d2">
-            <h3>Money &amp; Pouches Back</h3>
-            <p>A live-updating count of exactly what you're getting back, starting the day you start.</p>
-            <div class="money-stats">
-              <div class="money-stat">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5C4.5 9.2 7.6 6.5 11.5 6.5c2.9 0 5.4 1.4 6.4 3.4h1.6a1 1 0 0 1 1 1v2.4a1 1 0 0 1-1 1h-1c-.4 1-1.1 1.9-2 2.5V19a1 1 0 0 1-1 1h-1.4a1 1 0 0 1-1-1v-.6h-3v.6a1 1 0 0 1-1 1H7.7a1 1 0 0 1-1-1v-2.2c-1.4-1.1-2.2-2.6-2.2-4.3z"/><path d="M15.5 12h.01"/></svg>
-                <span class="money-num">$<span data-count="847" data-duration="1600">0</span></span>
-                <span class="money-cap">saved</span>
-              </div>
-              <div class="money-stat">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>
-                <span class="money-num"><span data-count="1240" data-duration="1600">0</span></span>
-                <span class="money-cap">pouches avoided</span>
-              </div>
-              <div class="money-stat">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>
-                <span class="money-num"><span data-count="62" data-duration="1600">0</span></span>
-                <span class="money-cap">cravings beaten</span>
-              </div>
-            </div>
-            <p class="money-note">Typical 90-day figures for a 1-can-a-day habit.</p>
-          </div>
-        </div>
+    <section class="sec" id="more">
+      <div class="wrap long">
+        <h2>Precision from minute 20 to month 12.</h2>
+        <figure class="phone long-a"><img src="assets/home/recovery.webp" width="720" height="1561" loading="lazy" alt="The Recovery screen: next milestone, a note about withdrawal waves, and a timeline that starts at 20 minutes with a You are here marker." /></figure>
+        <figure class="phone long-b"><img src="assets/home/cost.webp" width="720" height="1561" loading="lazy" alt="The cost screen: At this rate you'll spend $1,140 on pouches this year." /></figure>
+        <dl class="long-list">
+          <div><dt>Recovery timeline</dt><dd>A milestone map with 20 markers, from your first 20 minutes through month 12, and a "you are here" marker the whole way.</dd></div>
+          <div><dt>Weekly pattern report</dt><dd>NIX reads your own logs (sleep, triggers, risk hours) and writes you a plain-English report with one concrete thing to try next.</dd></div>
+          <div><dt>Money and pouches back</dt><dd>A live count of the pouches you didn't take and the money you kept, worked out from your own numbers.</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- ======================= DIFFERENTIATORS ======================= -->
-    <section class="section section-alt" id="different">
-      <div class="container">
-        <p class="eyebrow reveal">Why NIX</p>
-        <h2 class="reveal d1">Not a re-skinned<br/>quit-smoking app.</h2>
-        <div class="diff-grid">
-          <div class="diff-item reveal">
-            <h3>Built for pouches</h3>
-            <p>No lung metaphors, no vaping language. Every screen is built around oral nicotine — the habit you actually have.</p>
-          </div>
-          <div class="diff-item reveal d1">
-            <h3>Performance-first</h3>
-            <p>"Keep your edge" framing, not health-scare framing. NIX assumes you're quitting <em>while</em> performing, not instead of it.</p>
-          </div>
-          <div class="diff-item reveal d2">
-            <h3>A plan that bends</h3>
-            <p>Bad week? The taper adapts instead of breaking. Slips cost partial points, never a reset to day zero.</p>
-          </div>
-          <div class="diff-item reveal d3">
-            <h3>Private by design</h3>
-            <p>No accounts. No user database. Your quit history is encrypted on your device — and when you use the coach, your messages go out with no name or identity attached, and nothing is kept afterwards.</p>
-          </div>
-        </div>
+    <section class="sec paper" id="different">
+      <div class="wrap">
+        <h2>Not a re-skinned quit-smoking app.</h2>
+        <dl class="four">
+          <div><dt>Built for pouches</dt><dd>No lung metaphors, no vaping language. Every screen is built around oral nicotine — the habit you actually have.</dd></div>
+          <div><dt>Performance-first</dt><dd>"Keep your edge" framing, not health-scare framing. NIX assumes you're quitting while performing, not instead of it.</dd></div>
+          <div><dt>A plan that bends</dt><dd>Bad week? The taper adapts instead of breaking. Slips cost partial points, never a reset to day zero.</dd></div>
+          <div><dt>Private by design</dt><dd>No accounts. No user database. Your quit history is encrypted on your device — and when you use the coach, your messages go out with no name or identity attached, and nothing is kept afterwards.</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- ======================= FAQ ======================= -->
-    <section class="section" id="faq">
-      <div class="container container-narrow">
-        <p class="eyebrow reveal">Straight answers</p>
-        <h2 class="reveal d1">You're skeptical.<br/>That's the right instinct.</h2>
-        <div class="faq-list reveal d2">
+    <section class="sec paper faq" id="faq">
+      <div class="wrap faq-in">
+        <h2>You're skeptical.<br/>That's the right instinct.</h2>
+        <div class="faq-list">
           <details>
             <summary>Why not just quit cold turkey for free?<span class="faq-x" aria-hidden="true"></span></summary>
             <p>You can — most people have tried, and most cold-turkey attempts fail because there's no structure for hour 30, when it gets hard. NIX gives you a taper your brain can keep up with and an hour-by-hour roadmap, so you always know the next move instead of negotiating with yourself.</p>
@@ -540,54 +318,42 @@
       </div>
     </section>
 
-    <!-- ======================= FINAL CTA / WAITLIST ======================= -->
+    <section class="sec read" id="notes">
+      <div class="wrap read-in">
+        <h2>Read before you download anything.</h2>
+        <div><ul>
+          <li><a href="blog/zyn-withdrawal-timeline.html"><span>The Zyn withdrawal timeline, hour by hour</span></a></li>
+          <li><a href="blog/zyn-taper-schedule.html"><span>A Zyn taper schedule that survives work</span></a></li>
+          <li><a href="blog/taper-vs-cold-turkey.html"><span>Taper or quit Zyn cold turkey?</span></a></li>
+        </ul>
+        <p><a class="more" href="blog/">All notes on quitting pouches</a></p></div>
+      </div>
+    </section>
+
     <section class="final" id="waitlist">
-      <div class="final-glow" aria-hidden="true"></div>
-      <div class="container final-inner">
-        <svg class="mark mark-lg reveal" viewBox="0 0 32 32" aria-hidden="true">
-          <rect width="32" height="32" rx="8" fill="var(--surface)"/>
-          <circle cx="16" cy="16" r="10.5" fill="none" stroke="#242a32" stroke-width="3.4"/><path d="M5.5 16a10.5 10.5 0 0 1 21 0" fill="none" stroke="var(--mint)" stroke-width="3.4" stroke-linecap="round"/><circle cx="16" cy="16" r="6.4" fill="#12161b" stroke="#2b323a" stroke-width="1"/>
-        </svg>
-        <h2 class="reveal d1">Quit Zyn. Keep your edge.</h2>
-        <p class="section-lede reveal d2">NIX is live on iOS. The hardest 72 hours of your quit are already mapped.</p>
-
-        <div class="reveal d2" style="margin-top:20px">
-          <a href="https://apps.apple.com/app/apple-store/id6798907308?pt=129234132&amp;ct=site-final&amp;mt=8" class="btn btn-primary">Download on the App Store</a>
-        </div>
-
-        <p class="hero-note reveal d4">For iPhone · Free to download · No account required</p>
+      <div class="wrap">
+        <img src="assets/home/icon.webp" width="84" height="84" alt="" loading="lazy" />
+        <h2>Quit Zyn. <span class="nb">Keep your edge.</span></h2>
+        <p>NIX is live on iOS. The hardest 72 hours of your quit are already mapped.</p>
+        <a class="btn" href="https://apps.apple.com/app/apple-store/id6798907308?pt=129234132&amp;ct=site-final&amp;mt=8">Download on the App Store</a>
+        <p class="price">For iPhone · Free to download · <span class="nb">No account required</span><br/>NIX Pro: $59.99 a year with a 3-day free trial, or $11.99 a month (US prices)</p>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="wordmark wordmark-footer">
-        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
-          <rect width="32" height="32" rx="8" fill="var(--surface)"/>
-          <circle cx="16" cy="16" r="10.5" fill="none" stroke="#242a32" stroke-width="3.4"/>
-          <path d="M5.5 16a10.5 10.5 0 0 1 21 0" fill="none" stroke="var(--mint)"
-                stroke-width="3.4" stroke-linecap="round"/>
-          <circle cx="16" cy="16" r="6.4" fill="#12161b" stroke="#2b323a" stroke-width="1"/>
-        </svg>
-        <span>NIX</span>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <p><span class="brand"><img src="assets/home/icon.webp" width="30" height="30" alt="" loading="lazy" /><span>NIX</span></span>No lectures. No shame. Just a protocol.</p>
+        <nav aria-label="Footer">
+          <a href="#protocol">The Protocol</a><a href="#sos">Craving SOS</a><a href="#performance">Performance Mode</a><a href="#faq">FAQ</a><a href="blog/">Blog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a>
+        </nav>
       </div>
-      <p class="footer-tag">No lectures. No shame. Just a protocol that works.</p>
-      <div class="footer-links">
-        <a href="#protocol">The Protocol</a>
-        <a href="#sos">Craving SOS</a>
-        <a href="#performance">Performance Mode</a>
-        <a href="#faq">FAQ</a>
-        <a href="blog/">Blog</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="support.html">Support</a>
-      </div>
-      <p class="footer-fine">© 2026 NIX. NIX is a behavioral support tool, not a medical device. Zyn, Velo, On! and Rogue are trademarks of their respective owners; NIX is not affiliated with or endorsed by them.</p>
+      <p class="legal">© 2026 NIX. NIX is a behavioral support tool, not a medical device. Zyn, Velo, On! and Rogue are trademarks of their respective owners; NIX is not affiliated with or endorsed by them.</p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="home.js" defer></script>
 
   <!-- Cloudflare Web Analytics — cookieless, no personal data, no consent banner needed.
        Marketing page only: the legal pages are intentionally left untracked, since
