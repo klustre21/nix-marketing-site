@@ -15,8 +15,8 @@ from smoking research transfer badly.
 - **Craving SOS** — a guided protocol for the acute craving window, roughly five minutes.
 - **Performance Mode** — front-loads remaining allowance around protected work hours, so
   withdrawal fog lands in the hours that matter least.
-- **Recovery Score** — a single measure that dips on a slip and recovers, with no reset
-  and no streak to lose.
+- **Recovery Score** — a four-factor measure that dips on a slip and recovers, without
+  resetting to zero. (The separate clean-time streak does restart after a slip.)
 - **Recovery timeline** — what changes physiologically from minute 20 through month 12.
 
 ## Positioning
